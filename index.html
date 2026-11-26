@@ -4,14 +4,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>黃婉綾 HUANG, WAN-LING | Medical AI × Information Systems Portfolio</title>
-  <meta name="description" content="黃婉綾個人作品集：專注於醫療 AI 臨床決策支援原型、醫療資料與知識工程、深度學習電腦視覺與生醫物聯網多源感測。">
+  <title>黃婉綾 HUANG, WAN-LING | 智慧醫療 × 資訊系統開發作品集</title>
+  <meta name="description" content="黃婉綾個人作品集：專注於智慧醫療資訊系統設計、多源資料整合、LLM/RAG 應用、非接觸式健康預警感測與數位影像處理。">
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-  <!-- 頂部導覽列（整合視角切換膠囊） -->
+  <!-- 頂部導覽列 -->
   <header class="navbar">
     <div class="container nav-container">
       <a href="#" class="nav-brand">
@@ -19,19 +19,6 @@
         <span class="brand-name">黃婉綾</span>
         <span class="brand-title">HUANG, WAN-LING</span>
       </a>
-
-      <!-- 視角切換膠囊 (Audience Lens) -->
-      <div class="nav-lens-switcher" id="lens-switcher">
-        <button class="nav-lens-btn lens-med active" data-view="med" title="切換為醫學資訊 / 醫療 AI 視角">
-          <span>醫學資訊 / 醫療 AI</span>
-        </button>
-        <button class="nav-lens-btn lens-cs" data-view="cs" title="切換為資工 / AI / 系統開發視角">
-          <span>資工 / AI / 系統開發</span>
-        </button>
-        <button class="nav-lens-btn lens-all" data-view="all" title="切換為完整總覽視角">
-          <span>完整總覽</span>
-        </button>
-      </div>
 
       <!-- 導覽選單 -->
       <nav>
@@ -52,21 +39,22 @@
       <div class="hero-text-col">
         <div class="hero-tag" id="hero-lens-badge">
           <span class="hero-tag-dot"></span>
-          <span id="lens-badge-text">Medical Informatics & AI Lens</span>
+          <span id="lens-badge-text">Health Informatics × Systems & AI</span>
         </div>
         <div class="hero-name-row">
           <h1 class="hero-name">黃婉綾</h1>
           <span class="hero-name-en">HUANG, WAN-LING</span>
         </div>
         <div class="hero-headline" id="hero-headline">
-          Medical AI × Data Analysis × Intelligent Systems
+          智慧醫療 × 多源資料整合 × 資訊系統開發
         </div>
         <p class="hero-description" id="hero-desc">
-          以臨床需求與醫療流程為核心，結合大型語言模型、資料分析與系統開發，建立實證導向之智慧醫療決策支援原型。
+          以臨床與長照場域實際需求為出發點，結合多源資料整合、人工智慧輔助辨識與前後端系統開發，打造具可追溯性與穩定性的智慧醫療資訊系統。
         </p>
         <div class="hero-traits">
-          <span class="trait-chip">Medical AI</span>
-          <span class="trait-chip">Data Analysis</span>
+          <span class="trait-chip">Health Informatics</span>
+          <span class="trait-chip">Systems Architecture</span>
+          <span class="trait-chip">Multi-Source Data</span>
           <span class="trait-chip">LLM & RAG</span>
           <span class="trait-chip">Computer Vision</span>
           <span class="trait-chip">Biomedical IoT</span>
@@ -94,18 +82,18 @@
           <div class="hero-quick-meta">
             <div class="meta-item">
               <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+              <span>非接觸式健康預警專題（PyQt6 · Flask · 感控演算法）</span>
+            </div>
+            <div class="meta-item">
+              <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                 <path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"></path>
                 <polyline points="17 21 17 13 7 13 7 21"></polyline>
                 <polyline points="7 3 7 8 15 8"></polyline>
               </svg>
-              <span>臺大醫院 資訊室 實習（臨床儀表板 & RAG）</span>
-            </div>
-            <div class="meta-item">
-              <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <polyline points="16 18 22 12 16 6"></polyline>
-                <polyline points="8 6 2 12 8 18"></polyline>
-              </svg>
-              <span>Medical AI / Data Projects（7 項完整專案）</span>
+              <span>臺大醫院 資訊室 實習（臨床儀表板 & 衛教 RAG）</span>
             </div>
             <div class="meta-item">
               <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -139,13 +127,18 @@
         </div>
         <h2 class="section-title" id="projects-section-title">專案成果與系統開發</h2>
         <p class="section-subtitle" id="projects-section-subtitle">
-          點擊任一專案卡片，可展開完整專案分析（Case Study）與系統操作展示。
+          涵蓋長照健康預警專題、臺大醫院實習系統與在學實作，點擊任一專案卡片可展開完整分析與系統架構。
         </p>
+      </div>
+
+      <!-- 專案領域篩選列 -->
+      <div class="project-filter-bar" id="project-filter-bar" role="tablist" aria-label="專案領域篩選">
+        <!-- 由 main.js 動態生成篩選按鈕 -->
       </div>
 
       <!-- 專案卡片動態網格 -->
       <div class="projects-grid" id="projects-container">
-        <!-- 由 main.js 依據選定視角動態渲染 -->
+        <!-- 由 main.js 依據選定篩選動態渲染 -->
       </div>
     </div>
   </section>
@@ -190,11 +183,11 @@
         <div class="timeline-item">
           <div class="timeline-dot"></div>
           <div class="timeline-period">113-1 ~ 115-1</div>
-          <h3 class="timeline-title">教學助理（TA）與班級幹部經歷</h3>
+          <h3 class="timeline-title">教學助理（TA）、實驗室管理與班級幹部經歷</h3>
           <ul class="timeline-bullets">
             <li>113-1 程式設計(一) TA、113-2 程式設計(二) TA</li>
             <li>115-1 系統分析與設計 TA、115-1 網頁程式設計 TA</li>
-            <li>113-2 ~ 115-1 擔任班代，協助班級事務協調與溝通</li>
+            <li>多次擔任醫資實驗室管理人員與班級代表，協助實驗室設備事務及課程溝通協調</li>
           </ul>
         </div>
       </div>
@@ -217,7 +210,7 @@
           <div>
             <div class="award-sem">學業榮譽</div>
             <div class="award-title">健康暨醫學工程學院 書卷獎 × 3</div>
-            <div class="award-desc">112-1、113-1、113-2 連續多學期榮獲全班第一名 / 成績優異</div>
+            <div class="award-desc">112-1、113-1、113-2 榮獲書卷獎（三次全班第 1 名、112-2 全班第 2 名）</div>
           </div>
         </div>
 
@@ -227,7 +220,7 @@
           <div>
             <div class="award-sem">學生榮譽與獎學金</div>
             <div class="award-title">創辦人獎學金 ＆ 模範學生 × 4</div>
-            <div class="award-desc">李應兆優良學生獎學金（112-2、113-1）、德明模範學生（113-2）、包德明模範學生（114-1）</div>
+            <div class="award-desc">李應兆優良學生獎學金（112-2、113-1）、德明模範學生（113-2）、包德明模範學生（114-1）｜113-2 通識優良專題報告佳作獎</div>
           </div>
         </div>
 
@@ -250,7 +243,7 @@
       <div class="section-header">
         <div class="section-eyebrow">TECHNICAL SKILLS</div>
         <h2 class="section-title">專業技術棧</h2>
-        <p class="section-subtitle">涵蓋全端軟體開發、大型語言模型與視覺 AI，以及生醫感測器整合與邊緣運算平台。</p>
+        <p class="section-subtitle">涵蓋前後端與桌面系統開發、大型語言模型與電腦視覺 AI，以及生醫感測器整合與邊緣運算平台。</p>
       </div>
 
       <div class="skills-grid-container">
@@ -265,8 +258,8 @@
             <h4 class="skill-subgroup-title">程式開發 (Programming & Application)</h4>
             <div class="skill-tags-flow">
               <span class="keyword-tag">C# / Python / JavaScript</span>
-              <span class="keyword-tag">ASP.NET Core</span>
-              <span class="keyword-tag">PyQt5 / Qt Designer</span>
+              <span class="keyword-tag">ASP.NET Core / Flask</span>
+              <span class="keyword-tag">PyQt5 / PyQt6 / Qt Designer</span>
               <span class="keyword-tag">HTML / CSS / jQuery</span>
             </div>
           </div>
@@ -275,7 +268,7 @@
             <h4 class="skill-subgroup-title">AI 與資料處理 (AI & Data Processing)</h4>
             <div class="skill-tags-flow">
               <span class="keyword-tag">PyTorch / Ultralytics YOLO</span>
-              <span class="keyword-tag">OpenCV / NumPy</span>
+              <span class="keyword-tag">OpenCV / YuNet / SFace / NumPy</span>
               <span class="keyword-tag">LLM API (Gemini / Local LLM)</span>
               <span class="keyword-tag">RAG / ChromaDB / E5 Embeddings</span>
               <span class="keyword-tag">Tesseract OCR</span>
@@ -303,7 +296,7 @@
             <h4 class="skill-subgroup-title">運算平台 (Computing Platform & Edge AI)</h4>
             <div class="skill-tags-flow">
               <span class="keyword-tag yellow-tag"><strong>ESP32</strong>｜感測資料擷取與裝置控制</span>
-              <span class="keyword-tag yellow-tag"><strong>CanMV-K230</strong>｜邊緣 AI / 影像運算</span>
+              <span class="keyword-tag yellow-tag"><strong>CanMV-K230</strong>｜邊緣骨架與聲學 AI</span>
               <span class="keyword-tag yellow-tag"><strong>Arduino Uno</strong>｜微控制器整合</span>
             </div>
           </div>
@@ -313,16 +306,17 @@
             <div class="skill-tags-flow">
               <span class="keyword-tag yellow-tag"><strong>MAX30102</strong>｜PPG 心率／血氧</span>
               <span class="keyword-tag yellow-tag"><strong>MLX90614 DCI</strong>｜非接觸式體溫量測</span>
-              <span class="keyword-tag yellow-tag"><strong>毫米波雷達</strong>｜非接觸式呼吸／胸腔活動</span>
-              <span class="keyword-tag yellow-tag"><strong>AM2320</strong>｜環境溫濕度感測</span>
-              <span class="keyword-tag yellow-tag"><strong>VL53L1X</strong>｜距離偵測與校正</span>
+              <span class="keyword-tag yellow-tag"><strong>Grove 超音波</strong>｜即時測距補償</span>
+              <span class="keyword-tag yellow-tag"><strong>SR602 PIR</strong>｜低功耗人體喚醒</span>
+              <span class="keyword-tag yellow-tag"><strong>AM2320</strong>｜環境溫濕度校正</span>
             </div>
           </div>
 
           <div class="skill-subgroup">
-            <h4 class="skill-subgroup-title">周邊模組 (Peripheral Modules)</h4>
+            <h4 class="skill-subgroup-title">周邊與回饋模組 (Peripheral Modules)</h4>
             <div class="skill-tags-flow">
               <span class="keyword-tag yellow-tag"><strong>PN532</strong>｜NFC 加密讀寫</span>
+              <span class="keyword-tag yellow-tag"><strong>EZ Kit+</strong>｜現場聲光警示</span>
               <span class="keyword-tag yellow-tag"><strong>SGP30</strong>｜空氣品質／氣體感測</span>
               <span class="keyword-tag yellow-tag"><strong>HC-05</strong>｜Bluetooth SPP 無線通訊</span>
             </div>
@@ -340,7 +334,7 @@
           <div class="footer-brand-title">黃婉綾 HUANG, WAN-LING</div>
           <p class="footer-brand-desc">
             銘傳大學 智慧醫療與永續管理學系<br>
-            專注於智慧醫療資訊系統、大型語言模型落地應用、多模態感測物聯網與影像演算法開發。
+            專注於智慧醫療資訊系統設計、多源資料整合、LLM/RAG 應用與非接觸式健康感測開發。
           </p>
         </div>
         <div>

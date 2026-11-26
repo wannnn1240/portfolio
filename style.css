@@ -87,7 +87,7 @@ body {
 }
 
 /* ==========================================================================
-   頂部導覽列 (Navbar) - 整合視角切換器
+   頂部導覽列 (Navbar)
    ========================================================================== */
 .navbar {
   position: sticky;
@@ -136,58 +136,6 @@ body {
   border-left: 1px solid var(--border-light);
   padding-left: 0.6rem;
   font-weight: 500;
-}
-
-/* 整合在導覽列中的視角膠囊切換器 */
-.nav-lens-switcher {
-  display: flex;
-  align-items: center;
-  background-color: var(--border-subtle);
-  padding: 3px;
-  border-radius: var(--radius-full);
-  border: 1px solid var(--border-light);
-  gap: 2px;
-}
-
-.nav-lens-btn {
-  border: none;
-  background: transparent;
-  padding: 0.35rem 0.85rem;
-  font-size: 0.82rem;
-  font-weight: 600;
-  color: var(--text-secondary);
-  border-radius: var(--radius-full);
-  cursor: pointer;
-  transition: var(--transition);
-  display: flex;
-  align-items: center;
-  gap: 0.35rem;
-  white-space: nowrap;
-}
-
-.nav-lens-btn:hover {
-  color: var(--text-primary);
-}
-
-.nav-lens-btn.active {
-  background-color: #FFFFFF;
-  color: var(--teal-800);
-  box-shadow: var(--shadow-sm);
-}
-
-.nav-lens-btn.active.lens-med {
-  color: var(--teal-800);
-  border: 1px solid var(--teal-200);
-}
-
-.nav-lens-btn.active.lens-cs {
-  color: var(--yellow-800);
-  border: 1px solid var(--yellow-200);
-}
-
-.nav-lens-btn.active.lens-all {
-  color: var(--text-primary);
-  border: 1px solid var(--border-light);
 }
 
 .nav-menu {
@@ -549,8 +497,58 @@ body {
 }
 
 /* ==========================================================================
-   專案卡片網格 (Projects Grid)
+   專案篩選與卡片網格 (Project Filter & Grid)
    ========================================================================== */
+.project-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 1.75rem;
+}
+
+.filter-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  background-color: #FFFFFF;
+  border: 1px solid var(--border-light);
+  color: var(--text-secondary);
+  font-size: 0.86rem;
+  font-weight: 600;
+  padding: 0.45rem 0.95rem;
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  transition: var(--transition);
+  box-shadow: var(--shadow-sm);
+}
+
+.filter-pill:hover {
+  border-color: var(--teal-200);
+  color: var(--teal-800);
+  background-color: var(--teal-50);
+}
+
+.filter-pill.active {
+  background-color: var(--teal-700);
+  border-color: var(--teal-700);
+  color: #FFFFFF;
+}
+
+.filter-count {
+  font-size: 0.74rem;
+  font-family: var(--font-mono);
+  padding: 0.08rem 0.42rem;
+  border-radius: var(--radius-full);
+  background-color: var(--border-subtle);
+  color: var(--text-muted);
+}
+
+.filter-pill.active .filter-count {
+  background-color: rgba(255, 255, 255, 0.22);
+  color: #FFFFFF;
+}
+
 .projects-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
